@@ -1,5 +1,8 @@
-<img width="706" height="270" alt="image" src="https://github.com/user-attachments/assets/6d8a0224-caba-413f-888c-919ec2bc7dd2" />
 ## Variables
+
+<img width="706" height="270" alt="image" src="https://github.com/user-attachments/assets/6d8a0224-caba-413f-888c-919ec2bc7dd2" />
+
+Les variables typo partent du principe que l'écran le plus petit est 360px, et le plus grand 1728px.
 
 ### Couleurs
 
