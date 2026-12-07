@@ -11,6 +11,8 @@ Dans le **Gestionnaire de styles > Styles de thème > Eléments > Container** : 
 
 Etant donné que le **Container** fonctionne en Flexbox, cette largeur est une "largeur maximum" et pas une largeur fixe.
 
+Dans les variables typo, on part du principe que l'écran le plus petit est **360px**, et le plus grand **1728px**.
+
 ## Principes importants
 
 ### 1. Padding sur les Sections
